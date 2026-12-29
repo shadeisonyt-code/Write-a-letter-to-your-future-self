@@ -1,0 +1,39 @@
+:root{box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
+*,*:before,*:after{box-sizing:inherit}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:#133161;color:#111;font:500 1.25rem Jost,Futura,sans-serif;overflow-x:hidden}
+main{max-width:1036px;margin:auto;position:relative;padding-bottom:40px}
+header{max-width:517px;margin:auto;background:#1c437e;border-radius:0 0 10px 10px;color:#fff;text-align:center;padding:4px 12px 14px;font-family:Shrikhand,Georgia,serif}
+h1{font-weight:400;font-size:clamp(1.6rem,6vw,2.4rem);margin:0 0 6px}header p{margin:0;font-size:1.05rem}
+.tom{position:absolute;left:13px;top:10px;width:185px}
+.llama{position:absolute;right:0;top:370px;width:210px}
+form{width:min(624px,94%);margin:auto;background:#dfe4df;border:3px solid #000;border-radius:10px;padding:8px 8% 24px}
+label{display:block;margin:4px 16px 10px}
+textarea,input{width:100%;border:1px solid #111;background:transparent;font:inherit;color:inherit;border-radius:36px;padding:20px 28px}
+textarea{height:214px;resize:vertical;margin-bottom:14px}input{height:72px}
+button{cursor:pointer;font:1rem 'Archivo Black',Arial,sans-serif;background:#d01414;color:#fff;border:0;border-radius:50%/50%;width:min(382px,100%);height:58px;display:block;margin:14px auto 0}
+button:hover{background:#ad0e0e}:focus-visible{outline:3px solid #f5c542;outline-offset:2px}
+#err{color:#a00;min-height:1.4em;margin:8px 0 0;text-align:center;font-size:1rem}
+#sealed{text-align:center;color:#fff;padding:20px 12px}
+h2{font:400 clamp(1.8rem,7vw,2.6rem) Shrikhand,Georgia,serif;margin:20px 0 40px}
+svg{width:min(424px,100%);animation:drop .7s cubic-bezier(.3,1.5,.5,1)}
+@keyframes drop{from{transform:translateY(-60px) scale(.6);opacity:0}}
+@media(prefers-reduced-motion:reduce){svg{animation:none}}
+#letter{white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;background:#f9fbe7;color:#111;border:3px solid #000;border-radius:10px;padding:28px;max-width:624px;margin:0 auto 10px}
+main{width:1036px;height:582px;position:relative;overflow:hidden;margin:0}
+main>*{position:absolute;margin:0}
+header{left:273px;top:0;width:518px;height:112px}header h1{font-size:38px;margin:0 0 8px}header p{font-size:19px}
+.tom{left:13px;top:8px;width:184px}.llama{left:828px;top:370px;width:210px}
+form{left:206px;top:112px;width:624px;height:480px;padding:0}
+form>*{position:absolute;left:49px;width:520px;margin:0}
+label{font-size:22px;left:76px}[for=msg]{top:8px}[for=date]{top:277px}
+textarea{top:47px;height:214px;resize:none}input{top:315px;height:72px}
+form button{left:132px;top:400px;width:382px}button{border-radius:42px/29px}
+#err{top:460px;font-size:14px;line-height:14px;min-height:0}
+#sealed{left:0;top:0;width:1036px;height:582px;padding:0}
+#sealed>*{position:absolute;left:0;right:0;margin:auto}
+h2{top:30px;font-size:40px}#env{top:133px;width:424px}#when{top:425px}
+#open{top:465px}#reset{top:522px;height:48px}#letter{top:105px;height:310px;overflow:auto}
+
+/* background music player */
+#player{position:fixed;left:12px;bottom:12px;display:flex;gap:8px;align-items:center;background:#1c437e;color:#fff;padding:8px 12px;border-radius:30px;font-size:14px;z-index:5}
+#player button{width:auto;height:36px;margin:0;padding:0 14px;border-radius:18px;font-size:12px}

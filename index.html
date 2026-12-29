@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>A letter to future you</title>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Jost:wght@500&family=Archivo+Black&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><main>
+<img class="tom" src="tomato.webp" alt="Tomato wearing sunglasses">
+<header><h1>A letter to future you</h1><p>write it today. Open it when time comes</p></header>
+<img class="llama" src="llama.webp" alt="Unicorn llama in pixel sunglasses">
+<form id="form" novalidate>
+<label for="msg">Dear future me,</label><textarea id="msg"></textarea>
+<label for="date">Open this letter on</label><input type="date" id="date">
+<p id="err" role="alert"></p><button type="button" id="seal">SEAL MY LETTER</button></form>
+<section id="sealed" hidden aria-live="polite"><h2 id="title"></h2>
+<svg id="env" viewBox="0 0 424 278" aria-label="Sealed envelope"><path d="M6 6H418V272H6Z" fill="#f9fbe7" stroke="#000" stroke-width="9"/><path d="M8 8L212 139 416 8M8 270L212 139 416 270" fill="none" stroke="#000" stroke-width="7"/><circle cx="212" cy="139" r="41" fill="#bd5149" stroke="#000" stroke-width="3"/><circle cx="212" cy="139" r="31" fill="none" stroke="#000" stroke-width="5"/><path d="M212 116Q215 146 236 150Q215 153 212 170Q209 153 188 150Q209 146 212 116ZM228 122l3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#ffd814"/></svg>
+<p id="when"></p><div id="letter" hidden></div>
+<button id="open">OPEN MY LETTER</button><button id="reset">WRITE A NEW LETTER</button></section>
+</main><div id="player">
+<button type="button" id="stop">Stop</button>
+<button type="button" id="next">Next</button>
+<audio id="audio" src="song1.mp3"></audio>
+</div>
+<script src="script.js"></script></body></html>
