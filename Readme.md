@@ -16,6 +16,7 @@ I got this idea when i was scrolling reels and I really like it. So I decided to
 - Cool UI
 - Custom self-made Music
 
+<img width="1832" height="907" alt="image" src="https://github.com/user-attachments/assets/29c78512-93c6-45c1-aa9b-413ba6f9ca0e" />
 
 
 
