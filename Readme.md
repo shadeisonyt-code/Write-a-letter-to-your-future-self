@@ -52,6 +52,6 @@ cd
 open index.html
 ```
 ## Credits
-- less than 20% of Ai was used . I used Ai to learn basic html and how to make page sequences in javascript
+- less than 10% of Ai was used . I used Ai to learn how to make a date selector and function to set the date so the letter opens at right time.
 
-Crazy fun making this project
+HAD FUN IN THIS ONE TOOOOOOOOO
